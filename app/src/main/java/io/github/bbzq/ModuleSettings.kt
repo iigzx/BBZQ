@@ -170,6 +170,15 @@ object ModuleSettings {
     const val KEY_HOST_ACCOUNT_UID = "host_account_uid"
     const val KEY_HOST_ACCOUNT_NAME = "host_account_name"
     const val KEY_HIDE_DESKTOP_ICON = "hide_desktop_icon"
+
+    // ---- Bili-Patcher 自有开关（静态改包后由 BiliPatcherBridge 读取） ----
+    const val KEY_BP_DEV_PANEL = "bp_dev_panel"
+    const val KEY_BP_VERBOSE_LOG = "bp_verbose_log"
+    const val KEY_BP_TELEMETRY_OFF = "bp_telemetry_off"
+    const val KEY_BP_BOOT_OPT = "bp_boot_opt"
+    const val KEY_BP_ADS_OFF = "bp_ads_off"
+    const val KEY_BP_PAUSE_AD_OFF = "bp_pause_ad_off"
+    const val KEY_BP_PRIVATE_STORAGE = "bp_private_storage"
     const val KEY_ACCEPT_PRERELEASE_UPDATE = "accept_prerelease_update"
     const val KEY_COMMENT_DISABLE = "vid_comment_disable"
     const val KEY_COMMENT_NO_QUICK_REPLY = "vid_comment_no_quick_reply"

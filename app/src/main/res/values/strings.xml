@@ -874,4 +874,21 @@
     <!-- 风控采集伪装 -->
     <string name="risk_control_spoof_title">风控采集良民伪装</string>
     <string name="risk_control_spoof_summary">伪造 com.bilibili.gripper.riskcontrol.RiskCollect 的 36 项设备风险检测（Root / Xposed / Frida / 代理 / VPN / 模拟器等）与风险应用扫描结果，并保留合法 BUVID 校验码上报为正常设备。</string>
+
+    <!-- Bili-Patcher 静态改包装置 -->
+    <string name="bp_section_title">Bili-Patcher</string>
+    <string name="bp_dev_panel_title">开发者面板</string>
+    <string name="bp_dev_panel_summary">开启后 bilibili://debugenv/settings 入口可用（vks0.isDebug）</string>
+    <string name="bp_verbose_log_title">日志文件 VERBOSE</string>
+    <string name="bp_verbose_log_summary">把 B 站日志文件级别调到 VERBOSE（Lehc.execute）</string>
+    <string name="bp_telemetry_off_title">关闭埋点</string>
+    <string name="bp_telemetry_off_summary">Neuron / KMP Neuron / InfoEyes 三套埋点停止上报</string>
+    <string name="bp_boot_opt_title">启动优化</string>
+    <string name="bp_boot_opt_summary">启动期性能开关 + 跳过启动期 IP 属地查询</string>
+    <string name="bp_ads_off_title">去信息流广告</string>
+    <string name="bp_ads_off_summary">信息流里的广告卡 / cm_* / banner_v8 大图卡</string>
+    <string name="bp_pause_ad_off_title">去暂停页广告</string>
+    <string name="bp_pause_ad_off_summary">暂停页广告开关的 4 个读取点强制关闭</string>
+    <string name="bp_private_storage_title">允许三方APP访问私有存储</string>
+    <string name="bp_private_storage_summary">开启后可在 MT 管理器等文件管理器里通过 SAF 访问 B 站私有目录</string>
 </resources>

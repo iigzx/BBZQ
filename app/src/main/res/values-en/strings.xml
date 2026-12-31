@@ -823,4 +823,21 @@
     <!-- Risk control spoofing -->
     <string name="risk_control_spoof_title">Spoof risk control telemetry</string>
     <string name="risk_control_spoof_summary">Reports a clean device state for com.bilibili.gripper.riskcontrol.RiskCollect (all 36 root / Xposed / Frida / proxy / VPN / emulator checks and suspicious app scans) while preserving valid BUVID checksums.</string>
+
+    <!-- Bili-Patcher static patch settings -->
+    <string name="bp_section_title">Bili-Patcher</string>
+    <string name="bp_dev_panel_title">Developer panel</string>
+    <string name="bp_dev_panel_summary">Enable bilibili://debugenv/settings entry (vks0.isDebug)</string>
+    <string name="bp_verbose_log_title">Verbose log file</string>
+    <string name="bp_verbose_log_summary">Raise Bilibili log file level to VERBOSE (Lehc.execute)</string>
+    <string name="bp_telemetry_off_title">Disable tracking</string>
+    <string name="bp_telemetry_off_summary">Stop Neuron / KMP Neuron / InfoEyes uploads</string>
+    <string name="bp_boot_opt_title">Startup optimization</string>
+    <string name="bp_boot_opt_summary">Performance switches + skip the startup IP location lookup</string>
+    <string name="bp_ads_off_title">Remove feed ads</string>
+    <string name="bp_ads_off_summary">Filter ad cards / cm_* / banner_v8 from the home feed</string>
+    <string name="bp_pause_ad_off_title">Remove paused-page ads</string>
+    <string name="bp_pause_ad_off_summary">Force off the 4 paused-page ad switches</string>
+    <string name="bp_private_storage_title">Allow 3rd-party access to private storage</string>
+    <string name="bp_private_storage_summary">Expose Bilibili private dirs via SAF for MT Manager etc.</string>
 </resources>

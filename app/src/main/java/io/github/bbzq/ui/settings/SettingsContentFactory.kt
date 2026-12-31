@@ -421,6 +421,7 @@ class SettingsContentFactory(
                     }
                 }
                 pageRoot.addSettingsSection(context.getString(R.string.home_section_more)) { moduleEntryRows() }
+                pageRoot.addSettingsSection(context.getString(R.string.bp_section_title)) { biliPatcherRows() }
                 indexSearchTargets = true
             }
 
